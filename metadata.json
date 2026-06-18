@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio",
+  "description": "A premium minimalist portfolio showcasing Motion Design and UGC videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
